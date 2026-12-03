@@ -449,7 +449,7 @@ class LayoutManager {
         msg += `*TOTAL DO PEDIDO: ${totalStr}*\n\n`;
         msg += `Aguardo o retorno para alinhar o pagamento e a entrega!`;
 
-        window.open(`https://wa.me/554497387673?text=${encodeURIComponent(msg)}`, '_blank');
+        window.open(`https://wa.me/5544999186679?text=${encodeURIComponent(msg)}`, '_blank');
     }
 
     renderThemeGrid() {

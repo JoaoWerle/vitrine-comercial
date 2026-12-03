@@ -252,6 +252,14 @@ class LayoutManager {
         // Update categories from theme config
         this.categories = theme.categories || ['Meninas', 'Meninos', 'Bebês', 'Calçados', 'Acessórios', 'Ofertas'];
 
+        // Sync admin modal category options with active theme
+        const categorySelect = document.getElementById('pCategory');
+        if (categorySelect) {
+            categorySelect.innerHTML = this.categories
+                .map(cat => `<option value="${cat}">${cat}</option>`)
+                .join('');
+        }
+
         // Full Re-render of structural components
         LayoutRenderer.renderTopBar(theme);
         LayoutRenderer.renderHeader(theme, {
